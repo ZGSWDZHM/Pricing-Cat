@@ -45,4 +45,6 @@
 未经许可，请勿进行二次销售或重新打包发布。
 
 ## 🐱 界面展示
-<img width="358" height="205" alt="image" src="https://github.com/user-attachments/assets/9ed69b0f-1fa0-4aa8-8bd5-6532544dfd27" />
+
+<img width="1093" height="756" alt="image" src="https://github.com/user-attachments/assets/d49cbe77-da47-4a23-b5e9-52610fc50587" />
+
